@@ -38,7 +38,7 @@ open class SimpleActivity : BaseSimpleActivity() {
 
     override fun getAppLauncherName() = getString(R.string.app_launcher_name)
 
-    override fun getRepositoryName() = "Contacts"
+    override fun getRepositoryName() = "Connections"
 
     protected fun getPhoneNumberFromIntent(intent: Intent): String? {
         if (intent.extras?.containsKey(KEY_PHONE) == true) {
